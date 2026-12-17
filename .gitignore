@@ -1,0 +1,20 @@
+# outputs and downloaded data are not versioned
+output/
+data/**/*.csv
+data/**/*.rda
+data/**/*.zip
+data/**/*.xls
+data/**/*.xlsx
+data/**/*.txt
+data/**/out/
+data/cgm/*/
+data/bbk/m??.csv
+# raw simulation results (attached to the GitHub release instead)
+simulations/**/results/
+simulations/**/logs/
+*.tgz
+*.tar.gz
+release_assets/
+__pycache__/
+*.pyc
+.DS_Store
